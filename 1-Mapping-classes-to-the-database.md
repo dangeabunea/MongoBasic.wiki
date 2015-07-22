@@ -9,7 +9,8 @@ public class PersonMap: MongoClassMap<Person>
 {
     protected override void MapEntity(BsonClassMap<Person> cm)
     {
-        cm.MapIdField(x => x.Id);
+        //when note auto mapping, specify id generator for id property
+        cm.MapIdField(x => x.Id).SetIdGenerator(new ObjectIdGenerator());
         cm.MapProperty(x => x.Name);
         cm.MapProperty(x => x.Age);
     }
