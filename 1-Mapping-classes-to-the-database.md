@@ -1,4 +1,4 @@
-### The class mappings
+### Mapping classes to the database
 
 As you saw in the examples, there are no annotations on the classes that you want to persist in the database. All the mappings are done in separate components, in order to not pollute objects with database concerns. The MongoBasic philosophy states that you will need one mapping per class. So, for each class that you want to persist in the database, you will need a class map. This is similar to other popular ORM frameworks.
 
@@ -15,6 +15,4 @@ public class PersonMap: MongoClassMap<Person>
     }
 }
 ````
-
-### Mongo Configuration
 
