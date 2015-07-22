@@ -56,3 +56,7 @@ mongoSession.DeleteAll<Person>();
 mongoSession.DropAllCollections();
 ````
 
+<b>NOTE</b>
+
+The Save method will either insert or update a document, based on the value of the 'Id' property.
+
