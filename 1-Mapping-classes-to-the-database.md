@@ -17,3 +17,6 @@ public class PersonMap: MongoClassMap<Person>
 }
 ````
 
+<b>NOTE</b>
+
+Each class that you want to map, needs to have an 'Id' property. Depending on the Id generation method that you will use, this property can be of type 'string', 'ObjectId', 'int' or 'long';
